@@ -3,6 +3,7 @@
 快速启动：
 
 ```powershell
+git clone https://github.com/duociwanjuhanjinlun/2025multimodal.git
 pip install -r requirements.txt
 ```
 
